@@ -4,9 +4,9 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/ai/core"
-	"github.com/vertikon/mcp-hulk/internal/application/dtos"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-marketplace-integrator/internal/ai/core"
+	"github.com/vertikon/mcp-marketplace-integrator/internal/application/dtos"
+	"github.com/vertikon/mcp-marketplace-integrator/pkg/logger"
 	"go.uber.org/zap"
 )
 

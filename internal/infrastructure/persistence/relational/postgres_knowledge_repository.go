@@ -8,9 +8,9 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
-	"github.com/vertikon/mcp-hulk/internal/domain/repositories"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-marketplace-integrator/internal/domain/entities"
+	"github.com/vertikon/mcp-marketplace-integrator/internal/domain/repositories"
+	"github.com/vertikon/mcp-marketplace-integrator/pkg/logger"
 	"go.uber.org/zap"
 )
 

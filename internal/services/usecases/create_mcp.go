@@ -4,9 +4,9 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
-	"github.com/vertikon/mcp-hulk/internal/domain/repositories"
-	"github.com/vertikon/mcp-hulk/internal/domain/value_objects"
+	"github.com/vertikon/mcp-marketplace-integrator/internal/domain/entities"
+	"github.com/vertikon/mcp-marketplace-integrator/internal/domain/repositories"
+	"github.com/vertikon/mcp-marketplace-integrator/internal/domain/value_objects"
 )
 
 // CreateMCPInput represents input for CreateMCP use case

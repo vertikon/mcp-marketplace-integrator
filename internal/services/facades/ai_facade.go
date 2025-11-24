@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/ai/core"
-	"github.com/vertikon/mcp-hulk/internal/services/policies"
+	"github.com/vertikon/mcp-marketplace-integrator/internal/ai/core"
+	"github.com/vertikon/mcp-marketplace-integrator/internal/services/policies"
 )
 
 // AIFacade provides a simplified interface for AI operations
